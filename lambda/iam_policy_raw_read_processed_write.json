@@ -1,0 +1,10 @@
+{
+  "Records": [
+    {
+      "s3": {
+        "bucket": { "name": "retailpulsechirag-700002442408-ap-southeast-2-an" },
+        "object": { "key": "raw/online_retail_II.xlsx" }
+      }
+    }
+  ]
+}
