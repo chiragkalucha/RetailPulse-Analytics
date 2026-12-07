@@ -1,0 +1,8 @@
+venv/
+test-venv/
+.env
+data/
+notebooks/
+.git/
+__pycache__/
+*.pyc
